@@ -27,8 +27,7 @@ To recreate the development environment, you need the following software and/or 
 I found these websites useful in developing this software:
 
 * [Bro Code- Java GUI](https://www.youtube.com/watch?v=7GaAW-DdPuI)
-*
-*
+* [Color Chooser - Java](https://docs.oracle.com/javase/tutorial/uiswing/components/colorchooser.html)
 
 ## Future Work
 
